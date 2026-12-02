@@ -124,7 +124,7 @@
       ],
       "price": "140 DKK",
       "ageLimit": "18+",
-      "isFeatured": false
+      "isFeatured": true
     },
     {
       "id": 4,
@@ -250,7 +250,7 @@
       ],
       "price": "110 DKK",
       "ageLimit": "18+",
-      "isFeatured": false
+      "isFeatured": true
     },
     {
       "id": 7,
